@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.3.1/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "formatter": {
     "enabled": true,
     "formatWithErrors": false,
@@ -11,7 +11,10 @@
   },
   "linter": {
     "enabled": true,
-    "rules": { "recommended": true, "style": { "noParameterAssign": "off" } }
+    "rules": {
+      "preset": "recommended",
+      "style": { "noParameterAssign": "off" }
+    }
   },
   "javascript": {
     "formatter": {

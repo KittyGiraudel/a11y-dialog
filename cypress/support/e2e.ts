@@ -1,5 +1,5 @@
 import 'cypress-real-events/support'
-import '@cypress/fiddle'
+import '@bahmutov/cypress-fiddle'
 import { getFocusableEdges } from '../fixtures/dom-utils.js'
 
 declare global {
